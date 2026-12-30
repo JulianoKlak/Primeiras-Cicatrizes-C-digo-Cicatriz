@@ -52,3 +52,40 @@ Nos seus 10 minutos: anote a definição de hardware e de software com as suas p
     Hardware: parte física, executa e pode ser tocada. Ex.: HD, placa de vídeo, teclado.
     Software: instrução, decide e coordena. Ex.: sistema operacional, WhatsApp.
     Dúvida que ficou: firmware é hardware ou software?
+
+
+---------------------- Dia 2 -------------------------------------
+
+Agora você faz (25 min)
+Descubra qual é o sistema operacional do seu computador e do seu celular, com versão. Escreva os dois. Se você não sabe onde olhar, procura — dev se vira, lembra?
+    
+    Meu notebook tem dual boot, então tenho no SSD o Ubuntu 24.04 e o Windows 10; meu celular é um Motorola com Android 15.
+
+Liste 4 coisas que o seu sistema operacional faz por você todo dia sem você perceber. Uma delas pode ser uma entrada do teclado: descreva o evento e como o SO ajuda o aplicativo a recebê-lo, sem presumir prioridade nem atendimento imediato. Nada de copiar da teoria: pensa no seu uso real.
+
+    1. Divide o tempo do processador entre navegador, editor de código e outros programas abertos;
+    2. Aloca e libera memória RAM conforme abro e fecho aplicativos;
+    3. Organiza meus arquivos e pastas no SSD e controla quem pode acessá-los;
+    4. Cuida da rede e dos periféricos, como Wi-Fi, mouse e teclado.
+
+Escreva, com suas palavras, por que o navegador não é o sistema operacional. Duas frases, sem enrolar.
+
+    O navegador é apenas um aplicativo que acessa e exibe sites, geralmente usando HTTPS.
+
+Abra o gerenciador de tarefas (ou monitor de atividade) e anote 5 processos rodando agora que você nem sabia que existiam. Não mata nenhum, seu curioso. Só observa.
+
+    1. Visual Studio Code
+    2. Google Chrome
+    3. Windows Explorer
+    4. Microsoft Defender Antimalware Service
+    5. Processo do tempo de Execução do Servidor do Cliente
+
+
+Revisão (10 min)
+Anote: o que o SO gerencia, um exemplo de cada função e o nome do SO das suas máquinas. Anota também, com suas palavras, o que acontece quando você aperta uma tecla: entrada do dispositivo, tratamento pelo sistema e entrega ao aplicativo — sem prometer atendimento imediato. E onde você confundia aplicativo com sistema operacional — todo mundo confunde, a diferença é quem admite.
+
+
+Só considero feito se
+Você passa se consegue explicar o que o sistema operacional faz e por que dois programas abertos ao mesmo tempo não se matam e por que uma interrupção não garante resposta na hora. Sem ler. Com suas palavras.
+
+    O SO consegue manter dois programas abertos ao mesmo tempo pq ele trabalha como um sindico colocando ordem na casa e mantendo cada aplicação com sua quantidade de memória alocada.
